@@ -1,0 +1,12 @@
+mexico_library:
+  - type: video
+    src: /images/peru_2026/IMG_9814-web.mp4
+    poster: /images/peru_2026/IMG_9814-poster.jpg
+    mime_type: video/mp4
+    alt: A view through the suspended bookshelves toward the whale skeleton in Biblioteca Vasconcelos.
+  - type: image
+    src: /images/peru_2026/IMG_9816-web.jpg
+    alt: An overhead architectural view inside Biblioteca Vasconcelos.
+  - type: image
+    src: /images/peru_2026/IMG_9829-web.jpg
+    alt: The suspended whale skeleton and interior of Biblioteca Vasconcelos.

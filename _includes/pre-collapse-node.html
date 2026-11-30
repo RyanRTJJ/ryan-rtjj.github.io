@@ -1,0 +1,33 @@
+{% assign pre_collapse_node_items = include.items %}
+{% assign pre_collapse_node_count = pre_collapse_node_items | size %}
+{% if pre_collapse_node_count == 1 %}
+  {% assign pre_collapse_item = pre_collapse_node_items | first %}
+  <div class="pre-collapse__cell">
+    {% if pre_collapse_item.type == 'video' %}
+      <video controls playsinline preload="metadata" aria-label="{{ pre_collapse_item.alt | escape }}"{% if pre_collapse_item.poster %} poster="{{ pre_collapse_item.poster | relative_url }}"{% endif %}>
+        <source src="{{ pre_collapse_item.src | relative_url }}" type="{{ pre_collapse_item.mime_type | default: 'video/mp4' }}">
+        <a href="{{ pre_collapse_item.src | relative_url }}">Download the video</a>.
+      </video>
+    {% else %}
+      <img src="{{ pre_collapse_item.src | relative_url }}" alt="{{ pre_collapse_item.alt | escape }}" loading="lazy" decoding="async">
+    {% endif %}
+  </div>
+{% elsif pre_collapse_node_count > 1 %}
+  {% assign pre_collapse_depth = include.depth | plus: 0 %}
+  {% assign pre_collapse_orientation = pre_collapse_depth | modulo: 2 %}
+  {% assign pre_collapse_remaining_count = pre_collapse_node_count | minus: 1 %}
+  {% assign pre_collapse_remaining = pre_collapse_node_items | slice: 0, pre_collapse_remaining_count %}
+  {% assign pre_collapse_last_index = pre_collapse_node_count | minus: 1 %}
+  {% assign pre_collapse_last = pre_collapse_node_items | slice: pre_collapse_last_index, 1 %}
+  {% assign pre_collapse_next_depth = pre_collapse_depth | plus: 1 %}
+  <div class="pre-collapse__split pre-collapse__split--{% if pre_collapse_orientation == 0 %}vertical{% else %}horizontal{% endif %}">
+    {% include pre-collapse-node.html items=pre_collapse_remaining depth=pre_collapse_next_depth %}
+    {% comment %}Recursive includes reuse Liquid variable names, so recompute the
+    right leaf from this include's own arguments after rendering the left tree.{% endcomment %}
+    {% assign pre_collapse_right_count = include.items | size %}
+    {% assign pre_collapse_right_index = pre_collapse_right_count | minus: 1 %}
+    {% assign pre_collapse_right = include.items | slice: pre_collapse_right_index, 1 %}
+    {% assign pre_collapse_right_depth = include.depth | plus: 1 %}
+    {% include pre-collapse-node.html items=pre_collapse_right depth=pre_collapse_right_depth %}
+  </div>
+{% endif %}
