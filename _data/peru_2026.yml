@@ -10,3 +10,16 @@ mexico_library:
   - type: image
     src: /images/peru_2026/IMG_9829-web.jpg
     alt: The suspended whale skeleton and interior of Biblioteca Vasconcelos.
+
+mexico_tacos:
+  - type: image
+    src: /images/peru_2026/IMG_9837-web.jpg
+    alt: A group selfie with the staff at a Mexico City taco stand.
+  - type: video
+    src: /images/peru_2026/IMG_9840-web.mp4
+    poster: /images/peru_2026/IMG_9840-poster.jpg
+    mime_type: video/mp4
+    alt: Passing through the Mexico City Metro during a short layover.
+  - type: image
+    src: /images/peru_2026/IMG_9835-web.jpg
+    alt: A large chicken taco served at a Mexico City street stand.
