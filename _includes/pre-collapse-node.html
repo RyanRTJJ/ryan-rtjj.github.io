@@ -2,16 +2,7 @@
 {% assign pre_collapse_node_count = pre_collapse_node_items | size %}
 {% if pre_collapse_node_count == 1 %}
   {% assign pre_collapse_item = pre_collapse_node_items | first %}
-  <div class="pre-collapse__cell">
-    {% if pre_collapse_item.type == 'video' %}
-      <video controls playsinline preload="metadata" aria-label="{{ pre_collapse_item.alt | escape }}"{% if pre_collapse_item.poster %} poster="{{ pre_collapse_item.poster | relative_url }}"{% endif %}>
-        <source src="{{ pre_collapse_item.src | relative_url }}" type="{{ pre_collapse_item.mime_type | default: 'video/mp4' }}">
-        <a href="{{ pre_collapse_item.src | relative_url }}">Download the video</a>.
-      </video>
-    {% else %}
-      <img src="{{ pre_collapse_item.src | relative_url }}" alt="{{ pre_collapse_item.alt | escape }}" loading="lazy" decoding="async">
-    {% endif %}
-  </div>
+  {% include media-cell.html item=pre_collapse_item class_name='pre-collapse__cell' %}
 {% elsif pre_collapse_node_count > 1 %}
   {% assign pre_collapse_depth = include.depth | plus: 0 %}
   {% assign pre_collapse_orientation = pre_collapse_depth | modulo: 2 %}

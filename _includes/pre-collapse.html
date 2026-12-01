@@ -1,5 +1,6 @@
 {% assign pre_collapse_items = include.items %}
 {% assign pre_collapse_direction = include.direction | default: 'pre' %}
+{% assign pre_collapse_start_depth = include.start_depth | default: 0 %}
 {% if pre_collapse_items and pre_collapse_items != empty %}
 <style>
   .pre-collapse-figure {
@@ -62,7 +63,7 @@
 
 <figure class="pre-collapse-figure" markdown="0">
   <div class="pre-collapse" style="--pre-collapse-aspect: {{ include.aspect_ratio | default: '3 / 2' }};">
-    {% include pre-collapse-node.html items=pre_collapse_items depth=0 direction=pre_collapse_direction %}
+    {% include pre-collapse-node.html items=pre_collapse_items depth=pre_collapse_start_depth direction=pre_collapse_direction %}
   </div>
   {% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
 </figure>

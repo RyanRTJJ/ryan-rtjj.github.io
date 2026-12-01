@@ -1,0 +1,11 @@
+{% assign media_cell_item = include.item %}
+<div class="{{ include.class_name | default: 'media-layout__cell' }}">
+  {% if media_cell_item.type == 'video' %}
+    <video controls playsinline preload="metadata" aria-label="{{ media_cell_item.alt | escape }}"{% if media_cell_item.poster %} poster="{{ media_cell_item.poster | relative_url }}"{% endif %}>
+      <source src="{{ media_cell_item.src | relative_url }}" type="{{ media_cell_item.mime_type | default: 'video/mp4' }}">
+      <a href="{{ media_cell_item.src | relative_url }}">Download the video</a>.
+    </video>
+  {% else %}
+    <img src="{{ media_cell_item.src | relative_url }}" alt="{{ media_cell_item.alt | escape }}" loading="lazy" decoding="async">
+  {% endif %}
+</div>
