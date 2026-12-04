@@ -1,7 +1,9 @@
+{% assign collapse_bottom_aspect = include.aspect_ratio | default: '1 / 1' %}
 {% include pre-collapse.html
   items=include.items
-  aspect_ratio=include.aspect_ratio
+  aspect_ratio=collapse_bottom_aspect
   caption=include.caption
+  split_ratios=include.split_ratios
   direction='pre'
   start_depth=1
 %}

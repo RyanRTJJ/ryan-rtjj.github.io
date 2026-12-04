@@ -61,3 +61,50 @@ colca_departure:
     poster: /images/peru_2026/IMG_9914-poster.jpg
     mime_type: video/mp4
     alt: Mountain scenery passing by on the road to Colca Canyon.
+
+colca_descent:
+  - type: image
+    src: /images/peru_2026/IMG_9931.jpg
+    alt: A group selfie while hiking down into Colca Canyon.
+
+  - type: video
+    src: /images/peru_2026/IMG_9926-web.mp4
+    poster: /images/peru_2026/IMG_9926-poster.jpg
+    mime_type: video/mp4
+    alt: Hikers beginning their descent into Colca Canyon.
+  - type: video
+    src: /images/peru_2026/IMG_9929-web.mp4
+    poster: /images/peru_2026/IMG_9929-poster.jpg
+    mime_type: video/mp4
+    alt: Following the guide along a narrow trail in Colca Canyon.
+
+colca_canyon:
+  - type: image
+    src: /images/peru_2026/IMG_9937.jpg
+    alt: Anna taking a photo above the river in Colca Canyon.
+  - type: video
+    src: /images/peru_2026/IMG_9945-web.mp4
+    poster: /images/peru_2026/IMG_9945-poster.jpg
+    mime_type: video/mp4
+    alt: A view down the river valley while descending into Colca Canyon.
+
+colca_bridge:
+  - type: image
+    src: /images/peru_2026/IMG_4874.JPG
+    alt: Anna and Ryan standing together on a suspension bridge in Colca Canyon.
+  - type: image
+    src: /images/peru_2026/IMG_9957.jpg
+    alt: Hikers following a rocky stream through Colca Canyon.
+
+colca_lunch:
+  - type: video
+    src: /images/peru_2026/IMG_9953-web.mp4
+    poster: /images/peru_2026/IMG_9953-poster.jpg
+    mime_type: video/mp4
+    alt: The garden and lodge where lunch was served in Colca Canyon.
+  - type: image
+    src: /images/peru_2026/IMG_9951.jpg
+    alt: Crackers, tomato, and avocado served before lunch in Colca Canyon.
+  - type: image
+    src: /images/peru_2026/IMG_9952.jpg
+    alt: Rice, potatoes, avocado, and lomo saltado served for lunch.

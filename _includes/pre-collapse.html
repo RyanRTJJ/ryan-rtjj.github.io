@@ -1,6 +1,7 @@
 {% assign pre_collapse_items = include.items %}
 {% assign pre_collapse_direction = include.direction | default: 'pre' %}
 {% assign pre_collapse_start_depth = include.start_depth | default: 0 %}
+{% assign pre_collapse_split_ratios = include.split_ratios | default: '' | split: ',' %}
 {% if pre_collapse_items and pre_collapse_items != empty %}
 <style>
   .pre-collapse-figure {
@@ -25,8 +26,17 @@
     min-height: 0;
   }
 
-  .pre-collapse__split--vertical { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .pre-collapse__split--horizontal { grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); }
+  .pre-collapse__split--vertical {
+    grid-template-columns:
+      minmax(0, var(--pre-collapse-first-fraction, 1fr))
+      minmax(0, var(--pre-collapse-second-fraction, 1fr));
+  }
+
+  .pre-collapse__split--horizontal {
+    grid-template-rows:
+      minmax(0, var(--pre-collapse-first-fraction, 1fr))
+      minmax(0, var(--pre-collapse-second-fraction, 1fr));
+  }
 
   .pre-collapse__cell {
     position: relative;
@@ -63,7 +73,7 @@
 
 <figure class="pre-collapse-figure" markdown="0">
   <div class="pre-collapse" style="--pre-collapse-aspect: {{ include.aspect_ratio | default: '3 / 2' }};">
-    {% include pre-collapse-node.html items=pre_collapse_items depth=pre_collapse_start_depth direction=pre_collapse_direction %}
+    {% include pre-collapse-node.html items=pre_collapse_items depth=pre_collapse_start_depth direction=pre_collapse_direction split_ratios=pre_collapse_split_ratios ratio_index=0 %}
   </div>
   {% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
 </figure>
