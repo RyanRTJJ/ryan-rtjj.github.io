@@ -90,10 +90,10 @@ colca_canyon:
 
 colca_bridge:
   - type: image
-    src: /images/peru_2026/IMG_4874.JPG
+    src: /images/peru_2026/IMG_4874.jpeg
     alt: Anna and Ryan standing together on a suspension bridge in Colca Canyon.
   - type: image
-    src: /images/peru_2026/IMG_9957.jpg
+    src: /images/peru_2026/IMG_9957.jpeg
     alt: Hikers following a rocky stream through Colca Canyon.
 
 colca_lunch:
@@ -108,3 +108,75 @@ colca_lunch:
   - type: image
     src: /images/peru_2026/IMG_9952.jpg
     alt: Rice, potatoes, avocado, and lomo saltado served for lunch.
+
+colca_ascent:
+  - type: video
+    src: /images/peru_2026/IMG_9984.mov
+    poster: /images/peru_2026/IMG_9984-poster.jpg
+    mime_type: video/quicktime
+    alt: Mules on the trail in the dark before dawn, lit by a headlamp.
+  - type: video
+    src: /images/peru_2026/IMG_9988.mov
+    poster: /images/peru_2026/IMG_9988-poster.jpg
+    mime_type: video/quicktime
+    alt: Anna hiking up past a mule on the trail out of Colca Canyon at dawn.
+  - type: video
+    src: /images/peru_2026/IMG_9989.mov
+    poster: /images/peru_2026/IMG_9989-poster.jpg
+    mime_type: video/quicktime
+    alt: Hikers climbing stone steps past cacti on the ascent out of Colca Canyon.
+
+colca_mules:
+  - type: image
+    src: /images/peru_2026/IMG_9999.jpeg
+    alt: Anna smiling with arms outstretched in front of the mountains of Colca Canyon.
+  - type: image
+    src: /images/peru_2026/IMG_4903.jpeg
+    alt: Ryan pointing at a pack mule passing on the trail out of Colca Canyon.
+
+colca_pics:
+  - type: image
+    src: /images/peru_2026/IMG_4893.jpeg
+    alt: Ryan taking a photo with his phone while hiking up the trail out of Colca Canyon.
+  - type: image
+    src: /images/peru_2026/anna_shoots_me.jpg
+    alt: Anna taking a photo with her phone on the trail out of Colca Canyon.
+
+colca_guide:
+  - type: video
+    src: /images/peru_2026/IMG_0013.mov
+    poster: /images/peru_2026/IMG_0013-poster.jpg
+    mime_type: video/quicktime
+    alt: Our guide and Anna stopped on the trail with Colca Canyon behind them.
+
+colca_terraces:
+  - type: image
+    src: /images/peru_2026/IMG_4913.jpeg
+    alt: Terraced farmland and a field of corn below the mountains at the mouth of Colca Canyon.
+
+colca_cabanaconde:
+  - type: image
+    src: /images/peru_2026/IMG_4911.jpeg
+    alt: A hiker making peace signs on the trail through the farmland outside Cabanaconde.
+  - type: image
+    src: /images/peru_2026/IMG_4915.jpeg
+    alt: The breakfast table overlooking the church and mountains in Cabanaconde.
+  - type: image
+    src: /images/peru_2026/IMG_4925.jpeg
+    alt: Anna and Ryan standing by the river at the hot spring in Colca Canyon.
+
+colca_alpacas:
+  - type: image
+    src: /images/peru_2026/IMG_0064.jpeg
+    alt: A herd of alpacas grazing on the high plains on the way back from Colca Canyon.
+  - type: image
+    src: /images/peru_2026/IMG_4953.jpeg
+    alt: An alpaca standing among green wetland pools on the high plains.
+
+colca_flag:
+  - type: image
+    src: /images/peru_2026/IMG_4961.jpeg
+    alt: Anna and Ryan holding up a Peruvian flag at a volcano viewpoint on the high plains.
+  - type: image
+    src: /images/peru_2026/group_photo.jpeg
+    alt: Our guide, Anna, Ryan, and a fellow hiker posing above Colca Canyon.
