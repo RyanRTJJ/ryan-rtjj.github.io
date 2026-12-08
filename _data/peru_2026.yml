@@ -1,11 +1,11 @@
 mexico_library:
   - type: video
-    src: /images/peru_2026/IMG_9814-web.mp4
+    src: /images/peru_2026/IMG_9814.mov
     poster: /images/peru_2026/IMG_9814-poster.jpg
-    mime_type: video/mp4
+    mime_type: video/quicktime
     alt: A view through the suspended bookshelves toward the whale skeleton in Biblioteca Vasconcelos.
   - type: image
-    src: /images/peru_2026/IMG_9816-web.jpg
+    src: /images/peru_2026/IMG_9816.jpeg
     alt: An overhead architectural view inside Biblioteca Vasconcelos.
   - type: image
     src: /images/peru_2026/IMG_9829-web.jpg
@@ -13,69 +13,69 @@ mexico_library:
 
 mexico_tacos:
   - type: image
-    src: /images/peru_2026/IMG_9837-web.jpg
+    src: /images/peru_2026/IMG_9837.jpeg
     alt: A group selfie with the staff at a Mexico City taco stand.
   - type: video
-    src: /images/peru_2026/IMG_9840-web.mp4
+    src: /images/peru_2026/IMG_9840.mov
     poster: /images/peru_2026/IMG_9840-poster.jpg
-    mime_type: video/mp4
+    mime_type: video/quicktime
     alt: Passing through the Mexico City Metro during a short layover.
   - type: image
-    src: /images/peru_2026/IMG_9835-web.jpg
+    src: /images/peru_2026/IMG_9835.jpeg
     alt: A large chicken taco served at a Mexico City street stand.
 
 arequipa_arrival:
   - type: image
-    src: /images/peru_2026/IMG_4799.JPG
+    src: /images/peru_2026/IMG_4799.jpeg
     alt: Pastries and an Andean latte at Mesamama in Arequipa.
   - type: image
-    src: /images/peru_2026/IMG_4800.JPG
+    src: /images/peru_2026/IMG_4800.jpeg
     alt: Anna and Ryan at a fruit market in Arequipa.
   - type: image
-    src: /images/peru_2026/IMG_9867.jpg
+    src: /images/peru_2026/IMG_9867.jpeg
     alt: A cut custard apple held in front of a market fruit stand.
 
 arequipa_monastery:
   - type: image
-    src: /images/peru_2026/IMG_4805.JPG
+    src: /images/peru_2026/IMG_4805.jpeg
     alt: Anna and Ryan standing in the courtyard of Santa Catalina Monastery in Arequipa.
   - type: image
-    src: /images/peru_2026/IMG_4823.JPG
+    src: /images/peru_2026/IMG_4823.jpeg
     alt: Ryan holding a drink at a cafe in Arequipa.
   - type: image
-    src: /images/peru_2026/IMG_9884.jpg
+    src: /images/peru_2026/IMG_9884.jpeg
     alt: Water channels and basins in a garden in Arequipa.
   - type: image
-    src: /images/peru_2026/IMG_9906.jpg
+    src: /images/peru_2026/IMG_9906.jpeg
     alt: Anna seated with a meal at a restaurant in Arequipa.
 
 colca_departure:
   - type: image
-    src: /images/peru_2026/IMG_4838.JPG
+    src: /images/peru_2026/IMG_4838.jpeg
     alt: Anna and Ryan riding the early-morning bus to Colca Canyon.
   - type: image
-    src: /images/peru_2026/IMG_9917.jpg
+    src: /images/peru_2026/IMG_9917.jpeg
     alt: Alpacas at Restaurant IncaFe.
   - type: video
-    src: /images/peru_2026/IMG_9914-web.mp4
+    src: /images/peru_2026/IMG_9914.mov
     poster: /images/peru_2026/IMG_9914-poster.jpg
-    mime_type: video/mp4
+    mime_type: video/quicktime
     alt: Mountain scenery passing by on the road to Colca Canyon.
 
 colca_descent:
   - type: image
-    src: /images/peru_2026/IMG_9931.jpg
+    src: /images/peru_2026/IMG_9931.jpeg
     alt: A group selfie while hiking down into Colca Canyon.
 
   - type: video
-    src: /images/peru_2026/IMG_9926-web.mp4
+    src: /images/peru_2026/IMG_9926.mov
     poster: /images/peru_2026/IMG_9926-poster.jpg
-    mime_type: video/mp4
+    mime_type: video/quicktime
     alt: Hikers beginning their descent into Colca Canyon.
   - type: video
-    src: /images/peru_2026/IMG_9929-web.mp4
+    src: /images/peru_2026/IMG_9929.mov
     poster: /images/peru_2026/IMG_9929-poster.jpg
-    mime_type: video/mp4
+    mime_type: video/quicktime
     alt: Following the guide along a narrow trail in Colca Canyon.
 
 colca_canyon:
