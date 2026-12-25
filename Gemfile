@@ -7,6 +7,9 @@ gem "jekyll-theme-chirpy", "~> 5.5", ">= 5.5.2"
 # Ryan's inserts to support emoji
 gem 'jekyll-emoji', '~> 1.0.3'
 
+# Removed from Ruby 3.4 default gems; required by liquid 4.0.x
+gem "bigdecimal"
+
 group :test do
   gem "html-proofer", "~> 3.18"
 end
