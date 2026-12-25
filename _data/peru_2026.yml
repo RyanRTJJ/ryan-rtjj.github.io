@@ -2,7 +2,6 @@ mexico_library:
   - type: video
     src: /images/peru_2026/IMG_9814.mov
     poster: /images/peru_2026/IMG_9814-poster.jpg
-    mime_type: video/quicktime
     alt: A view through the suspended bookshelves toward the whale skeleton in Biblioteca Vasconcelos.
   - type: image
     src: /images/peru_2026/IMG_9816.jpeg
@@ -18,7 +17,6 @@ mexico_tacos:
   - type: video
     src: /images/peru_2026/IMG_9840.mov
     poster: /images/peru_2026/IMG_9840-poster.jpg
-    mime_type: video/quicktime
     alt: Passing through the Mexico City Metro during a short layover.
   - type: image
     src: /images/peru_2026/IMG_9835.jpeg
@@ -59,7 +57,6 @@ colca_departure:
   - type: video
     src: /images/peru_2026/IMG_9914.mov
     poster: /images/peru_2026/IMG_9914-poster.jpg
-    mime_type: video/quicktime
     alt: Mountain scenery passing by on the road to Colca Canyon.
 
 colca_descent:
@@ -70,12 +67,10 @@ colca_descent:
   - type: video
     src: /images/peru_2026/IMG_9926.mov
     poster: /images/peru_2026/IMG_9926-poster.jpg
-    mime_type: video/quicktime
     alt: Hikers beginning their descent into Colca Canyon.
   - type: video
     src: /images/peru_2026/IMG_9929.mov
     poster: /images/peru_2026/IMG_9929-poster.jpg
-    mime_type: video/quicktime
     alt: Following the guide along a narrow trail in Colca Canyon.
 
 colca_canyon:
@@ -113,17 +108,14 @@ colca_ascent:
   - type: video
     src: /images/peru_2026/IMG_9984.mov
     poster: /images/peru_2026/IMG_9984-poster.jpg
-    mime_type: video/quicktime
     alt: Mules on the trail in the dark before dawn, lit by a headlamp.
   - type: video
     src: /images/peru_2026/IMG_9988.mov
     poster: /images/peru_2026/IMG_9988-poster.jpg
-    mime_type: video/quicktime
     alt: Anna hiking up past a mule on the trail out of Colca Canyon at dawn.
   - type: video
     src: /images/peru_2026/IMG_9989.mov
     poster: /images/peru_2026/IMG_9989-poster.jpg
-    mime_type: video/quicktime
     alt: Hikers climbing stone steps past cacti on the ascent out of Colca Canyon.
 
 colca_mules:
@@ -146,7 +138,6 @@ colca_guide:
   - type: video
     src: /images/peru_2026/IMG_0013.mov
     poster: /images/peru_2026/IMG_0013-poster.jpg
-    mime_type: video/quicktime
     alt: Our guide and Anna stopped on the trail with Colca Canyon behind them.
 
 colca_terraces:
@@ -185,21 +176,18 @@ salkantay_aqueduct:
   - type: video
     src: /images/peru_2026/IMG_0261.mov
     poster: /images/peru_2026/IMG_0261-poster.jpg
-    mime_type: video/quicktime
     alt: A hiker walking along an aqueduct toward the snow-capped mountains on the first day of the Salkantay trail.
 
 salkantay_humantay:
   - type: video
     src: /images/peru_2026/IMG_0283.mov
     poster: /images/peru_2026/IMG_0283-poster.jpg
-    mime_type: video/quicktime
     alt: Two hikers walking through a grassy valley past grazing horses toward the snow-capped mountains on the way to Humantay Lake.
 
 salkantay_humantay_lake:
   - type: video
     src: /images/peru_2026/IMG_0322.mov
     poster: /images/peru_2026/IMG_0322-poster.jpg
-    mime_type: video/quicktime
     alt: Glaciers and waterfalls above the turquoise water of Humantay Lake.
 
 salkantay_apacheta:
@@ -236,12 +224,10 @@ salkantay_day2_start:
   - type: video
     src: /images/peru_2026/IMG_0370.mov
     poster: /images/peru_2026/IMG_0370-poster.jpg
-    mime_type: video/quicktime
     alt: Hikers walking up the valley toward the snow-covered peak of Salkantay in the morning.
   - type: video
     src: /images/peru_2026/IMG_0371.mov
     poster: /images/peru_2026/IMG_0371-poster.jpg
-    mime_type: video/quicktime
     alt: A line of pack mules carrying supplies down a stone path on the Salkantay trail.
 
 salkantay_pass_ascent:
@@ -267,14 +253,12 @@ salkantay_pass_fog:
   - type: video
     src: /images/peru_2026/IMG_0410.mov
     poster: /images/peru_2026/IMG_0410-poster.jpg
-    mime_type: video/quicktime
     alt: The Abra Salkantay sign and piles of rocks at the pass, surrounded by fog.
 
 salkantay_peak_clouds:
   - type: video
     src: /images/peru_2026/IMG_0417.mov
     poster: /images/peru_2026/IMG_0417-poster.jpg
-    mime_type: video/quicktime
     alt: Clouds drifting across the snow-covered face of Salkantay under a blue sky.
 
 salkantay_panettone:
@@ -300,7 +284,6 @@ salkantay_coffee_farm:
   - type: video
     src: /images/peru_2026/IMG_0435.mov
     poster: /images/peru_2026/IMG_0435-poster.jpg
-    mime_type: video/quicktime
     alt: Anna grinding roasted coffee beans with a hand-cranked grinder.
 
 salkantay_day3_hike:
@@ -315,7 +298,6 @@ salkantay_third_lodge:
   - type: video
     src: /images/peru_2026/IMG_0465.mov
     poster: /images/peru_2026/IMG_0465-poster.jpg
-    mime_type: video/quicktime
     alt: Hikers walking across a grassy hilltop toward the third lodge's cabins, with mountains and clouds beyond.
 
 salkantay_telescope:
@@ -328,7 +310,6 @@ salkantay_telescope:
   - type: video
     src: /images/peru_2026/IMG_5257.mov
     poster: /images/peru_2026/IMG_5257-poster.jpg
-    mime_type: video/quicktime
     alt: The terraces of Machu Picchu seen through the telescope's eyepiece.
 
 salkantay_third_lodge_views:
@@ -343,7 +324,6 @@ salkantay_peru_rail:
   - type: video
     src: /images/peru_2026/IMG_0514.mov
     poster: /images/peru_2026/IMG_0514-poster.jpg
-    mime_type: video/quicktime
     alt: A PeruRail train approaching along the tracks through the jungle at Hidroeléctrica.
 
 aguas_calientes_night:
@@ -360,7 +340,6 @@ machu_picchu_overview:
   - type: video
     src: /images/peru_2026/IMG_0565.mov
     poster: /images/peru_2026/IMG_0565-poster.jpg
-    mime_type: video/quicktime
     alt: Machu Picchu ruins and terraces seen from above, with clouds drifting over the surrounding mountains
 
 machu_picchu_mixed_bricks:
@@ -378,7 +357,6 @@ machu_picchu_wall_imagery:
   - type: video
     src: /images/peru_2026/IMG_0580.mov
     poster: /images/peru_2026/IMG_0580-poster.jpg
-    mime_type: video/quicktime
     alt: Terraced stone walls at Machu Picchu with a wooden staircase and walkway
 
 machu_picchu_condor_temple:
@@ -390,5 +368,4 @@ train_selfie:
   - type: video
     src: /images/peru_2026/IMG_0609.mov
     poster: /images/peru_2026/IMG_0609-poster.jpg
-    mime_type: video/quicktime
     alt: Anna and Ryan smiling in their seats on the train, with another passenger standing behind them
