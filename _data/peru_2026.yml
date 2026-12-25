@@ -180,3 +180,215 @@ colca_flag:
   - type: image
     src: /images/peru_2026/group_photo.jpeg
     alt: Our guide, Anna, Ryan, and a fellow hiker posing above Colca Canyon.
+
+salkantay_aqueduct:
+  - type: video
+    src: /images/peru_2026/IMG_0261.mov
+    poster: /images/peru_2026/IMG_0261-poster.jpg
+    mime_type: video/quicktime
+    alt: A hiker walking along an aqueduct toward the snow-capped mountains on the first day of the Salkantay trail.
+
+salkantay_humantay:
+  - type: video
+    src: /images/peru_2026/IMG_0283.mov
+    poster: /images/peru_2026/IMG_0283-poster.jpg
+    mime_type: video/quicktime
+    alt: Two hikers walking through a grassy valley past grazing horses toward the snow-capped mountains on the way to Humantay Lake.
+
+salkantay_humantay_lake:
+  - type: video
+    src: /images/peru_2026/IMG_0322.mov
+    poster: /images/peru_2026/IMG_0322-poster.jpg
+    mime_type: video/quicktime
+    alt: Glaciers and waterfalls above the turquoise water of Humantay Lake.
+
+salkantay_apacheta:
+  - type: image
+    src: /images/peru_2026/IMG_5067.jpeg
+    alt: Ryan sitting beside his apacheta (stone tower) on the rocky slope by Humantay Lake.
+  - type: image
+    src: /images/peru_2026/IMG_0328.jpeg
+    alt: Anna standing at the edge of Humantay Lake.
+  - type: image
+    src: /images/peru_2026/IMG_0330.jpeg
+    alt: David writing music in a notebook on the rocks by Humantay Lake.
+
+salkantay_humantay_climb:
+  - type: image
+    src: /images/peru_2026/IMG_5046.jpeg
+    alt: Anna sitting on a rock above the green valley on the climb to Humantay Lake.
+  - type: image
+    src: /images/peru_2026/IMG_5052.jpeg
+    alt: Humantay Lake below the glaciers of Humantay mountain.
+
+salkantay_lodge_night:
+  - type: image
+    src: /images/peru_2026/IMG_5081.jpeg
+    alt: Anna taking a selfie on the lodge balcony with Salkantay mountain behind her.
+  - type: image
+    src: /images/peru_2026/IMG_0350.jpeg
+    alt: The snow-covered peak of Salkantay lit by the sun between two dark valley walls.
+  - type: image
+    src: /images/peru_2026/IMG_5083.jpeg
+    alt: Ryan in a headlamp holding a cup of tea at dinner in the lodge.
+
+salkantay_day2_start:
+  - type: video
+    src: /images/peru_2026/IMG_0370.mov
+    poster: /images/peru_2026/IMG_0370-poster.jpg
+    mime_type: video/quicktime
+    alt: Hikers walking up the valley toward the snow-covered peak of Salkantay in the morning.
+  - type: video
+    src: /images/peru_2026/IMG_0371.mov
+    poster: /images/peru_2026/IMG_0371-poster.jpg
+    mime_type: video/quicktime
+    alt: A line of pack mules carrying supplies down a stone path on the Salkantay trail.
+
+salkantay_pass_ascent:
+  - type: image
+    src: /images/peru_2026/IMG_0403.jpeg
+    alt: Anna smiling on the rocky trail with Salkantay emerging from the clouds behind her.
+  - type: image
+    src: /images/peru_2026/IMG_5118.jpeg
+    alt: Ryan on the rocky trail with the valley and misty peaks behind him.
+  - type: image
+    src: /images/peru_2026/IMG_5111.jpeg
+    alt: A small pond among boulders below the snow-covered face of Salkantay.
+
+salkantay_pass_sign:
+  - type: image
+    src: /images/peru_2026/IMG_5134.jpeg
+    alt: David, Anna, and Ryan at the Abra Salkantay sign marking the pass at 4600 meters.
+  - type: image
+    src: /images/peru_2026/IMG_0409.jpeg
+    alt: Ryan beside the Abra Salkantay sign marking the pass at 4600 meters.
+
+salkantay_pass_fog:
+  - type: video
+    src: /images/peru_2026/IMG_0410.mov
+    poster: /images/peru_2026/IMG_0410-poster.jpg
+    mime_type: video/quicktime
+    alt: The Abra Salkantay sign and piles of rocks at the pass, surrounded by fog.
+
+salkantay_peak_clouds:
+  - type: video
+    src: /images/peru_2026/IMG_0417.mov
+    poster: /images/peru_2026/IMG_0417-poster.jpg
+    mime_type: video/quicktime
+    alt: Clouds drifting across the snow-covered face of Salkantay under a blue sky.
+
+salkantay_panettone:
+  - type: image
+    src: /images/peru_2026/IMG_5152.jpeg
+    alt: Anna, Ryan, and David with a boxed panettone at Salkantay pass.
+
+salkantay_descent:
+  - type: image
+    src: /images/peru_2026/IMG_0429.jpeg
+    alt: A saddled horse grazing in a green valley below the clouded mountains on the descent from Salkantay pass.
+  - type: image
+    src: /images/peru_2026/IMG_0430.jpeg
+    alt: A hiker on the trail above a forested valley with a small village below, on the descent into the cloud forest.
+
+salkantay_coffee_farm:
+  - type: image
+    src: /images/peru_2026/IMG_5210.jpeg
+    alt: Red and green coffee fruit on a coffee plant at the coffee farm.
+  - type: image
+    src: /images/peru_2026/ryan_roasting_coffee.jpg
+    alt: Ryan roasting coffee beans in a pot over a wood fire.
+  - type: video
+    src: /images/peru_2026/IMG_0435.mov
+    poster: /images/peru_2026/IMG_0435-poster.jpg
+    mime_type: video/quicktime
+    alt: Anna grinding roasted coffee beans with a hand-cranked grinder.
+
+salkantay_day3_hike:
+  - type: image
+    src: /images/peru_2026/IMG_0461.jpeg
+    alt: Ryan taking a selfie with a fellow hiker on the trail above a green valley.
+  - type: image
+    src: /images/peru_2026/IMG_0460.jpeg
+    alt: Anna and a fellow hiker waving on a forested mountain trail.
+
+salkantay_third_lodge:
+  - type: video
+    src: /images/peru_2026/IMG_0465.mov
+    poster: /images/peru_2026/IMG_0465-poster.jpg
+    mime_type: video/quicktime
+    alt: Hikers walking across a grassy hilltop toward the third lodge's cabins, with mountains and clouds beyond.
+
+salkantay_telescope:
+  - type: image
+    src: /images/peru_2026/anna_telescoping.jpg
+    alt: Anna looking through a telescope on a tripod toward the mountains across the valley.
+  - type: image
+    src: /images/peru_2026/IMG_5256.jpeg
+    alt: Ryan looking through the telescope toward Machu Picchu across the valley.
+  - type: video
+    src: /images/peru_2026/IMG_5257.mov
+    poster: /images/peru_2026/IMG_5257-poster.jpg
+    mime_type: video/quicktime
+    alt: The terraces of Machu Picchu seen through the telescope's eyepiece.
+
+salkantay_third_lodge_views:
+  - type: image
+    src: /images/peru_2026/IMG_0480.jpeg
+    alt: The view of mountains and sunlit clouds through the window of the third lodge's cabin.
+  - type: image
+    src: /images/peru_2026/IMG_0495.jpeg
+    alt: Two hikers sitting on the grass at the edge of the third lodge's hilltop, overlooking the forested mountains.
+
+salkantay_peru_rail:
+  - type: video
+    src: /images/peru_2026/IMG_0514.mov
+    poster: /images/peru_2026/IMG_0514-poster.jpg
+    mime_type: video/quicktime
+    alt: A PeruRail train approaching along the tracks through the jungle at Hidroeléctrica.
+
+aguas_calientes_night:
+  - type: image
+    src: /images/peru_2026/IMG_0536.jpeg
+    alt: A stepped street lined with lit cafes and restaurants in Aguas Calientes at night.
+
+machu_picchu_first_view:
+  - type: image
+    src: /images/peru_2026/IMG_0547.jpeg
+    alt: The ruins of Machu Picchu emerging from the morning fog, with Huayna Picchu behind.
+
+machu_picchu_overview:
+  - type: video
+    src: /images/peru_2026/IMG_0565.mov
+    poster: /images/peru_2026/IMG_0565-poster.jpg
+    mime_type: video/quicktime
+    alt: Machu Picchu ruins and terraces seen from above, with clouds drifting over the surrounding mountains
+
+machu_picchu_mixed_bricks:
+  - type: image
+    src: /images/peru_2026/IMG_0570.jpeg
+    alt: A Machu Picchu doorway with a stone lintel, where large fitted blocks at the bottom meet smaller rough stones above
+  - type: image
+    src: /images/peru_2026/IMG_0572.jpeg
+    alt: Visitors walking along a path between stone walls at Machu Picchu, with terraces and the Guardhouse in the fog behind
+
+machu_picchu_wall_imagery:
+  - type: image
+    src: /images/peru_2026/IMG_0579.jpeg
+    alt: An information sign showing a stone wall with stones highlighted in yellow, captioned as a probable depiction of a hummingbird, its eggs, and a baby hummingbird on its head
+  - type: video
+    src: /images/peru_2026/IMG_0580.mov
+    poster: /images/peru_2026/IMG_0580-poster.jpg
+    mime_type: video/quicktime
+    alt: Terraced stone walls at Machu Picchu with a wooden staircase and walkway
+
+machu_picchu_condor_temple:
+  - type: image
+    src: /images/peru_2026/IMG_0583.jpeg
+    alt: The Temple of the Condor at Machu Picchu, with a carved rock on the ground between two large slanted rocks shaped like wings
+
+train_selfie:
+  - type: video
+    src: /images/peru_2026/IMG_0609.mov
+    poster: /images/peru_2026/IMG_0609-poster.jpg
+    mime_type: video/quicktime
+    alt: Anna and Ryan smiling in their seats on the train, with another passenger standing behind them
